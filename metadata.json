@@ -1,0 +1,6 @@
+{
+  "name": "Project Cost Tracker",
+  "description": "A standalone financial control board to track project budgets against actual labor, material, and equipment costs, featuring CSV/JSON import-export and visual profitability analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
